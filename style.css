@@ -1,0 +1,25 @@
+/* 我的课程表插件私有样式 */
+.mini-top{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:13px;color:#333}
+.mini-list{margin-top:8px}
+.mini-list .row{display:flex;gap:10px;align-items:center;padding:6px 10px;background:#fff;border:1px solid #eef0f5;border-radius:10px;margin-bottom:6px;font-size:12px}
+.mini-list .p{color:#f5541f;font-weight:700;flex:none}
+.mini-list .cn{flex:1;color:#333;font-weight:600}
+.mini-list .rm{color:#98a0b0;font-size:11px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.day{background:#f7f8fb;border:1px solid #eef0f5;border-radius:12px;padding:8px 6px;min-height:90px}
+.day.today{background:#fff4ed;border-color:#ffd2b8}
+.dh{font-size:11px;font-weight:700;color:#666;text-align:center;margin-bottom:8px}
+.day.today .dh{color:#f5541f}
+.cls{background:#fff;border:1px solid #eef0f5;border-radius:9px;padding:7px 6px;margin-bottom:6px;font-size:11px;line-height:1.5;color:#333}
+.cls b{color:#f5541f}
+.cls .sub{margin-top:3px;font-size:10px}
+.ced{display:flex;gap:6px;margin-top:5px}
+.ced button{border:0;background:#eef1f7;color:#888;border-radius:6px;font-size:10px;padding:2px 6px;cursor:pointer}
+@media(max-width:360px){.week{grid-template-columns:repeat(4,1fr)}}
+.modal{position:fixed;inset:0;background:rgba(12,16,24,.4);display:flex;align-items:flex-end;z-index:99}
+.mbox{width:100%;background:#fff;border-radius:18px 18px 0 0;padding:16px 16px 20px;max-height:92%;overflow:auto}
+.mh{font-weight:700;font-size:15px;margin-bottom:12px;display:flex;justify-content:space-between}
+.mx{border:0;background:transparent;color:#98a0b0;font-size:16px}
+.mbox label{display:block;font-size:12px;color:#8a8f9a;margin:10px 0 5px}
+.mbox input,.mbox select{width:100%;border:1px solid #e5e8ef;border-radius:10px;padding:10px;font-size:13px;background:#fafbfc;color:#222;font-family:inherit}
+.mact{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
