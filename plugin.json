@@ -1,13 +1,13 @@
 {
   "id": "tgpl-schedule",
   "name": "我的课程表",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "天冠社区",
   "desc": "一周课程表，今日课程一目了然，支持节次时间与教室备注。",
   "icon": "📅",
   "category": "学习工具",
   "permissions": ["本地存储"],
-  "slots": ["home", "standalone"],
+  "slots": ["drawer", "standalone"],
   "slotHeight": 180,
   "entry": "main.js",
   "style": "style.css"
